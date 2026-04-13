@@ -1,0 +1,51 @@
+Data,ID_Cliente,Nome_Cliente,ID_Vendedor,Nome_Vendedor,Cidade,Estado,Categoria_Produto,Produto,Quantidade,Preco_Unitario,Desconto,Valor_Total,Custo,Lucro,Metodo_Envio,Frequencia_Compra
+2023-01-05,C001,João Silva,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Smartphone,2,1200,0.05,2280,1800,480,Expresso,3
+2023-01-10,C002,Maria Santos,V002,Bruno Costa,Rio de Janeiro,RJ,Móveis,Sofá,1,2500,0.1,2250,1800,450,Padrão,1
+2023-01-15,C003,Pedro Almeida,V003,Carla Souza,Belo Horizonte,MG,Eletrônicos,Notebook,1,3500,0,3500,2800,700,Expresso,2
+2023-01-20,C004,Ana Pereira,V004,Daniel Lima,Brasília,DF,Roupas,Camiseta,5,50,0.15,212.5,125,87.5,Econômico,4
+2023-01-25,C005,Carlos Ferreira,V001,Ana Oliveira,São Paulo,SP,Alimentos,Cesta Básica,2,180,0,360,280,80,Padrão,2
+2023-02-03,C006,Juliana Costa,V005,Eduardo Santos,Curitiba,PR,Eletrônicos,Fone de Ouvido,3,120,0.05,342,240,102,Econômico,3
+2023-02-08,C007,Roberto Martins,V002,Bruno Costa,Rio de Janeiro,RJ,Móveis,Mesa,1,800,0.1,720,550,170,Padrão,1
+2023-02-12,C008,Fernanda Lima,V003,Carla Souza,Belo Horizonte,MG,Eletrônicos,Smart TV,1,2200,0.05,2090,1700,390,Expresso,2
+2023-02-18,C009,Marcelo Gomes,V006,Flávia Martins,Salvador,BA,Roupas,Calça,3,120,0,360,210,150,Econômico,2
+2023-02-25,C010,Patrícia Nunes,V004,Daniel Lima,Brasília,DF,Alimentos,Chocolate,10,8,0.05,76,40,36,Padrão,5
+2023-03-02,C001,João Silva,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Tablet,1,1500,0.1,1350,1100,250,Expresso,3
+2023-03-07,C011,Lucas Oliveira,V007,Gabriel Alves,Porto Alegre,RS,Móveis,Cadeira,4,150,0,600,400,200,Padrão,2
+2023-03-15,C012,Camila Rodrigues,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Câmera,1,1800,0.15,1530,1200,330,Expresso,1
+2023-03-20,C013,Rafael Mendes,V008,Helena Costa,Fortaleza,CE,Roupas,Vestido,2,180,0.05,342,200,142,Econômico,2
+2023-03-28,C014,Isabela Santos,V003,Carla Souza,Belo Horizonte,MG,Alimentos,Vinho,3,90,0,270,180,90,Padrão,3
+2023-04-05,C015,Gustavo Lima,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Impressora,1,600,0.1,540,400,140,Expresso,1
+2023-04-10,C002,Maria Santos,V009,Igor Silva,Recife,PE,Móveis,Estante,1,1200,0.05,1140,900,240,Padrão,1
+2023-04-18,C016,Aline Ferreira,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Monitor,2,800,0,1600,1200,400,Econômico,2
+2023-04-22,C017,Thiago Martins,V010,Juliana Pereira,Manaus,AM,Roupas,Jaqueta,1,250,0.1,225,150,75,Expresso,1
+2023-04-30,C018,Vanessa Alves,V004,Daniel Lima,Brasília,DF,Alimentos,Café,5,25,0,125,75,50,Padrão,4
+2023-05-05,C003,Pedro Almeida,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Smartphone,1,1300,0.05,1235,1000,235,Expresso,2
+2023-05-12,C019,Eduardo Costa,V003,Carla Souza,Belo Horizonte,MG,Móveis,Poltrona,1,900,0.15,765,600,165,Padrão,1
+2023-05-18,C020,Mariana Silva,V005,Eduardo Santos,Curitiba,PR,Eletrônicos,Fone de Ouvido,2,150,0,300,200,100,Econômico,2
+2023-05-25,C021,Ricardo Oliveira,V006,Flávia Martins,Salvador,BA,Roupas,Camisa,3,80,0.05,228,150,78,Padrão,3
+2023-05-30,C022,Cristina Mendes,V007,Gabriel Alves,Porto Alegre,RS,Alimentos,Azeite,2,35,0,70,45,25,Econômico,2
+2023-06-03,C001,João Silva,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Notebook,1,3800,0.1,3420,2900,520,Expresso,3
+2023-06-10,C023,Felipe Santos,V008,Helena Costa,Fortaleza,CE,Móveis,Cama,1,1500,0.05,1425,1100,325,Padrão,1
+2023-06-15,C024,Bianca Lima,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Smart TV,1,2500,0.15,2125,1800,325,Expresso,1
+2023-06-22,C025,Leonardo Ferreira,V009,Igor Silva,Recife,PE,Roupas,Calça,2,130,0,260,160,100,Econômico,2
+2023-06-28,C026,Amanda Gomes,V003,Carla Souza,Belo Horizonte,MG,Alimentos,Cerveja,10,12,0.05,114,70,44,Padrão,3
+2023-07-05,C027,Rodrigo Alves,V004,Daniel Lima,Brasília,DF,Eletrônicos,Tablet,1,1600,0.1,1440,1200,240,Expresso,1
+2023-07-12,C002,Maria Santos,V005,Eduardo Santos,Curitiba,PR,Móveis,Mesa,1,850,0,850,650,200,Padrão,1
+2023-07-18,C028,Natália Costa,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Câmera,1,1900,0.05,1805,1400,405,Econômico,1
+2023-07-25,C029,Victor Martins,V010,Juliana Pereira,Manaus,AM,Roupas,Vestido,1,200,0.1,180,110,70,Expresso,1
+2023-07-30,C030,Larissa Oliveira,V006,Flávia Martins,Salvador,BA,Alimentos,Chocolate,8,10,0,80,48,32,Padrão,4
+2023-08-04,C003,Pedro Almeida,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Smartphone,1,1350,0.05,1282.5,1050,232.5,Expresso,2
+2023-08-10,C031,Diego Santos,V007,Gabriel Alves,Porto Alegre,RS,Móveis,Cadeira,2,180,0.15,306,200,106,Padrão,1
+2023-08-16,C032,Carolina Lima,V003,Carla Souza,Belo Horizonte,MG,Eletrônicos,Monitor,1,850,0,850,650,200,Econômico,1
+2023-08-22,C033,Matheus Ferreira,V008,Helena Costa,Fortaleza,CE,Roupas,Jaqueta,1,280,0.05,266,180,86,Expresso,1
+2023-08-28,C034,Beatriz Alves,V004,Daniel Lima,Brasília,DF,Alimentos,Vinho,2,100,0.1,180,120,60,Padrão,2
+2023-09-05,C001,João Silva,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Impressora,1,650,0,650,450,200,Econômico,3
+2023-09-12,C035,Henrique Martins,V009,Igor Silva,Recife,PE,Móveis,Estante,1,1300,0.05,1235,950,285,Padrão,1
+2023-09-18,C036,Gabriela Costa,V001,Ana Oliveira,São Paulo,SP,Eletrônicos,Fone de Ouvido,3,130,0.1,351,210,141,Expresso,2
+2023-09-25,C037,André Oliveira,V005,Eduardo Santos,Curitiba,PR,Roupas,Camisa,4,85,0,340,220,120,Econômico,2
+2023-09-30,C038,Renata Mendes,V006,Flávia Martins,Salvador,BA,Alimentos,Café,6,28,0.05,159.6,96,63.6,Padrão,3
+2023-10-04,C002,Maria Santos,V003,Carla Souza,Belo Horizonte,MG,Eletrônicos,Notebook,1,3900,0.15,3315,3000,315,Expresso,1
+2023-10-10,C039,Fábio Lima,V007,Gabriel Alves,Porto Alegre,RS,Móveis,Poltrona,1,950,0,950,700,250,Padrão,1
+2023-10-16,C040,Daniela Santos,V002,Bruno Costa,Rio de Janeiro,RJ,Eletrônicos,Smart TV,1,2600,0.05,2470,2000,470,Econômico,1
+2023-10-22,C041,Paulo Ferreira,V010,Juliana Pereira,Manaus,AM,Roupas,Calça,3,140,0.1,378,240,138,Expresso,2
+2023-10-28,C042,Luciana Gomes,V004,Daniel Lima,Brasília,DF,Alimentos,Azeite,3,38,0,114,75,39,Padrão,2
